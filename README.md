@@ -1,5 +1,7 @@
 # PhantomDep PR Gate 👻 — audit the dependencies a pull request adds
 
+<p align="center"><img src="docs/icon.png" width="120" alt="PhantomDep PR Gate icon"></p>
+
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/RakTikoo/phantomdep-pr-gate)
 
 [![Tests](https://github.com/RakTikoo/phantomdep-pr-gate/actions/workflows/tests.yml/badge.svg)](https://github.com/RakTikoo/phantomdep-pr-gate/actions/workflows/tests.yml)
@@ -110,6 +112,13 @@ python3 phantomdep.py --base origin/main --head HEAD --live
 ```
 
 There is also a [pre-commit](#pre-commit-hook) hook.
+
+**Nix — this repo is a flake** (the command is still `phantomdep`):
+
+```bash
+nix run github:RakTikoo/phantomdep-pr-gate
+nix profile install github:RakTikoo/phantomdep-pr-gate
+```
 
 **For agent users:** this repository ships a `SKILL.md` for AI agents. Install it with `npx skills add RakTikoo/phantomdep-pr-gate`.
 
